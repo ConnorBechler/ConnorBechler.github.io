@@ -39,9 +39,9 @@
 
 <h2 id='Research'>Research</h2>
 
-<p>Wang, X., Wagner, S. E., Lin, Y.-H., & <b>Bechler, C.</b> (2026, December 7). Tone sandhi changes in Tianjin Mandarin and rural-to-urban migration. <i>Language Variation and Change</i>, 1–31. https://doi.org/10.1017/S0954394526100775</p>
-
 <p><b>Bechler, C.</b> (2027, January 6-9). <i>Testing the Competing Grammar Theory of Vowel Mergers</i>. [Conference presentation]. Linguistic Society of America (LSA) Annual Meeting, San Francisco, California, United States. <a href="https://ConnorBechler.github.io/research/LSA_2027_Abstract.pdf" target="_blank">[Abstract PDF]</a></p>
+
+<p>Wang, X., Wagner, S. E., Lin, Y.-H., & <b>Bechler, C.</b> (2026, December 7). Tone sandhi changes in Tianjin Mandarin and rural-to-urban migration. <i>Language Variation and Change</i>, 1–31. https://doi.org/10.1017/S0954394526100775</p>
 
 <p><b>Bechler, C.</b> (2026, October 22). <i>UHM in Michigan English: Variation as a Lens on the Grammar</i>. [Conference presentation]. New Ways of Analyzing Variation (NWAV) 54, Montreal, Quebec, Canada. <a href="https://ConnorBechler.github.io/research/NWAV_54_Abstract.pdf" target="_blank">[Abstract PDF]</a> <a href="https://ConnorBechler.github.io/research/ID 243 Bechler.pptx" target="_blank">[Slides]</a></p>
 
